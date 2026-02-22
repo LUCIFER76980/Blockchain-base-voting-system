@@ -186,4 +186,4 @@ This project is for educational purposes.
 
 ## 👨‍💻 Author
 
-Developed as a blockchain-based voting system demonstration.
+Hetkumar Patel
